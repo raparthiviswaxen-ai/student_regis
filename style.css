@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #74ebd5,
+        #acb6e5
+    );
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #444;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.form-section,
+.table-section {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.15);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+
+    background: #007bff;
+    color: white;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #007bff;
+    color: white;
+}
+
+.edit-btn {
+    background: orange;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: red;
+}
+
+/* Dynamic Scrollbar Container */
+.table-wrapper {
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+
+    body {
+        padding: 10px;
+    }
+
+    th,
+    td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    button {
+        font-size: 12px;
+    }
+}
